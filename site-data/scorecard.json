@@ -12649,12 +12649,6 @@
      "end": "2026-12-18"
     },
     {
-     "code": "SUV01",
-     "role": "Toinen varapuheenjohtaja",
-     "start": "2026-10-09",
-     "end": "2026-12-18"
-    },
-    {
      "code": "SUVTJ01",
      "role": "Toinen varapuheenjohtaja",
      "start": "2026-10-09",
@@ -12664,6 +12658,12 @@
      "code": "LIV01",
      "role": "Jäsen",
      "start": "2023-06-28",
+     "end": "2026-12-18"
+    },
+    {
+     "code": "SUV01",
+     "role": "Toinen varapuheenjohtaja",
+     "start": "2026-10-09",
      "end": "2026-12-18"
     }
    ],
